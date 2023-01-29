@@ -45,6 +45,17 @@ OpenAPI.Method.timestampToDate(data: number, data_type?: string): number;
  * @param {number} variable_type 【默认数值】变量类型
  */
 OpenAPI.Method.JudgeTypeConstantVariable(constant: number, variable: number, index_type: number, variable_type?: number): any;
+/**
+ * 光标系统样式名称
+ * 'default', 'auto', 'pointer', 'text', 'wait', 'help', 'crosshair', 'move', 'n-resize', 's-resize', 'w-resize', 'e-resize', 'nw-resize', 'sw-resize', 'ne-resize', 'se-resize'
+ */
+OpenAPI.Method.cursorSystemStyleName: string[];
+
+/**
+ * 基于cursorSystemStyleName来弹出指定名称
+ * @param {string[]} name 弹出指定的名称
+ */
+OpenAPI.Method.cursorSystemStyleName_spliceName(name: string[]): string[];
 ```
 ## UI
 ```ts
