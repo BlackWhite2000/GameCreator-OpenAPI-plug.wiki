@@ -56,6 +56,12 @@ OpenAPI.Method.cursorSystemStyleName: string[];
  * @param {string[]} name 弹出指定的名称
  */
 OpenAPI.Method.cursorSystemStyleName_spliceName(name: string[]): string[];
+
+/**
+ * 检查当前模板是否是兼容的模板ID。 false = 不兼容, true = 兼容
+ * @param {number[]} templateID 兼容的模板ID合集
+ */
+OpenAPI.Method.checkTemplateID(templateID: number[]): boolean;
 ```
 ## UI
 ```ts
