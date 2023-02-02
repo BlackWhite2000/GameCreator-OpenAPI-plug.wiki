@@ -39,12 +39,12 @@ OpenAPI.Method.timestampToDate(data: number, data_type?: string): number;
 
 /**
  * 判断常量变量类型
- * @param {number} constant 常量
+ * @param {any} constant 常量
  * @param {number} variable 变量
  * @param {number} index_type 选项类型
  * @param {number} variable_type 【默认数值】变量类型
  */
-OpenAPI.Method.JudgeTypeConstantVariable(constant: number, variable: number, index_type: number, variable_type?: number): any;
+OpenAPI.Method.JudgeTypeConstantVariable(constant: any, variable: number, index_type: number, variable_type?: number): any;
 /**
  * 光标系统样式名称
  * 'default', 'auto', 'pointer', 'text', 'wait', 'help', 'crosshair', 'move', 'n-resize', 's-resize', 'w-resize', 'e-resize', 'nw-resize', 'sw-resize', 'ne-resize', 'se-resize'
