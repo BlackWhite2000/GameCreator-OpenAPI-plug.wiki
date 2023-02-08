@@ -66,7 +66,17 @@ OpenAPI.Method.checkTemplateID(templateID: number[]): boolean;
 /**
  * 随机颜色
  */
-OpenAPI.Method.getRandomColor(): string
+OpenAPI.Method.getRandomColor(): string;
+
+/**
+ * 更简单的HttpRequest
+ * @param {string} url 请求地址 
+ * @param {any} json 数据, get写null即可 
+ * @param {any} completeText 完成事件 
+ * @param {any} errorText 发生错误时事件 
+ * @param {any} trigger 触发器
+ */
+OpenAPI.Method.sendRequest(url: string, json: any, completeText: any, errorText: any, trigger?: any): void;
 ```
 ## UI
 ```ts
@@ -87,7 +97,7 @@ OpenAPI.UI.listDataInit(list: UIList, list_modelGUI: any, list_len: number, isFo
  * @param delayed [可选 默认为0] 延迟显示
  * @param expandList [可选 默认为false] 展开列表，当ui为列表时会对里面每个item赋予data.tip的值，即tipData = data.tip
  */
-OpenAPI.ShowTips.addTipEvent(ui: UIBase, tipId: number, tipData: any, delayed?: number, expandList?: boolean): void
+OpenAPI.ShowTips.addTipEvent(ui: UIBase, tipId: number, tipData: any, delayed?: number, expandList?: boolean): void;
 ```
 ## GC
 ```ts
