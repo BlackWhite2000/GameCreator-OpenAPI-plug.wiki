@@ -62,6 +62,11 @@ OpenAPI.Method.cursorSystemStyleName_spliceName(name: string[]): string[];
  * @param {number[]} templateID 兼容的模板ID合集
  */
 OpenAPI.Method.checkTemplateID(templateID: number[]): boolean;
+
+/**
+ * 随机颜色
+ */
+OpenAPI.Method.getRandomColor(): string
 ```
 ## UI
 ```ts
@@ -73,6 +78,16 @@ OpenAPI.Method.checkTemplateID(templateID: number[]): boolean;
  * @param {boolean} isFocus 【默认关闭】是否设置焦点
  */
 OpenAPI.UI.listDataInit(list: UIList, list_modelGUI: any, list_len: number, isFocus?: boolean): void;
+
+/**
+ * 注册鼠标悬浮弹出提示框界面事件
+ * @param ui 需要注册的界面ui
+ * @param tipId 需要显示的界面id
+ * @param tipData 数据 如{"name":{text:"千叶不冷","age":{text:"18"}} 当显示提示框时会自动匹配到提示框界面中相同名字的组件并赋值
+ * @param delayed [可选 默认为0] 延迟显示
+ * @param expandList [可选 默认为false] 展开列表，当ui为列表时会对里面每个item赋予data.tip的值，即tipData = data.tip
+ */
+OpenAPI.ShowTips.addTipEvent(ui: UIBase, tipId: number, tipData: any, delayed?: number, expandList?: boolean): void
 ```
 ## GC
 ```ts
